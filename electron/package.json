@@ -1,0 +1,16 @@
+{
+  "name": "tnp-cybercrime-cowork-electron",
+  "private": true,
+  "version": "0.1.0",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "node ./node_modules/typescript/bin/tsc -p tsconfig.json",
+    "start": "node ./node_modules/typescript/bin/tsc -p tsconfig.json && node ./node_modules/electron/cli.js .",
+    "dev": "node ./node_modules/typescript/bin/tsc -p tsconfig.json && set ELECTRON_DEV=1 && node ./node_modules/electron/cli.js ."
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "electron": "^33.3.0",
+    "typescript": "^5.7.2"
+  }
+}

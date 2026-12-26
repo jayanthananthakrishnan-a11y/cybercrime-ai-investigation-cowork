@@ -1,0 +1,21 @@
+{
+  "evaluated_at_utc": "2026-12-25T16:59:31.170790+00:00",
+  "mode": "OFFLINE_DETERMINISTIC_SMOKE",
+  "llm_status": {
+    "mode": "STUB_OFFLINE_GUARDRAILS_ONLY",
+    "reachable": false
+  },
+  "metrics": {
+    "language_detection_accuracy": 1.0,
+    "legal_gate_accuracy": 1.0,
+    "verifier_guardrail_accuracy": 1.0,
+    "refusal_accuracy": 1.0,
+    "fabrication_block_rate": 1.0
+  },
+  "counts": {
+    "language": "6/6",
+    "legal_gate": "6/6",
+    "verifier": "4/4"
+  },
+  "overall_pass": true
+}
